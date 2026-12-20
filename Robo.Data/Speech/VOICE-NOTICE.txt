@@ -1,0 +1,15 @@
+Vietnamese male voice: Tram Vang, by vnhellboy.
+https://huggingface.co/vnhellboy/vietnamese-piper-voices
+The model card describes synthetic VoxCPM2 training data and the VAIS-1000
+and Lessac checkpoint lineage, including the Lessac research-use terms.
+Robo's Piper 2023 compatibility config uses the existing single-codepoint
+phoneme IDs in place of five optional multi-codepoint English diphthongs.
+The ONNX model is unmodified.
+
+English voices: Rhasspy Piper en_GB-vctk-medium (v1.0.0), p225 and p226.
+https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/en/en_GB/vctk/medium/MODEL_CARD
+CSTR VCTK Corpus v0.92: Junichi Yamagishi, Christophe Veaux, Kirsten MacDonald.
+https://doi.org/10.7488/ds/2645
+VCTK dataset license: Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+The Piper model card records the U.S. English Lessac warm start.

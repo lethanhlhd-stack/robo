@@ -1,0 +1,12 @@
+/r:Robo.Data\Pdf\Microsoft.Bcl.HashCode.dll
+/r:Robo.Data\Pdf\System.Buffers.dll
+/r:Robo.Data\Pdf\System.Memory.dll
+/r:Robo.Data\Pdf\System.Numerics.Vectors.dll
+/r:Robo.Data\Pdf\System.Runtime.CompilerServices.Unsafe.dll
+/r:Robo.Data\Pdf\UglyToad.PdfPig.Core.dll
+/r:Robo.Data\Pdf\UglyToad.PdfPig.dll
+/r:Robo.Data\Pdf\UglyToad.PdfPig.DocumentLayoutAnalysis.dll
+/r:Robo.Data\Pdf\UglyToad.PdfPig.Fonts.dll
+/r:Robo.Data\Pdf\UglyToad.PdfPig.Package.dll
+/r:Robo.Data\Pdf\UglyToad.PdfPig.Tokenization.dll
+/r:Robo.Data\Pdf\UglyToad.PdfPig.Tokens.dll
